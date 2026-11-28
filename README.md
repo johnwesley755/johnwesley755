@@ -40,6 +40,7 @@
 
 # 🚀 Technologies
 
+
 <p align="center">
 
 <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,java,spring,nodejs,express,python,fastapi,mongodb,postgres,firebase,git,github,docker,figma"/>
