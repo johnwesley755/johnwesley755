@@ -10,8 +10,6 @@
 
 ---
 
-
-
 # 💫 About Me
 
 <table>
